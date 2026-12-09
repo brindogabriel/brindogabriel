@@ -62,8 +62,6 @@ Incluye autenticación con cookies, protección CSRF y estructura preparada para
 ### 🛒 E-commerce – CopyPast  
 Plataforma de comercio electrónico con gestión de productos, carrito y experiencia de compra optimizada.
 
-🔗 https://www.copypast.com.ar  
-
 ---
 
 ### 🔧 Sistema de Gestión – FomentAR  
@@ -103,7 +101,7 @@ Utilizo IA como herramienta estratégica para:
 
 - 📧 **gabrielbrindo18@gmail.com**  
 - 💼 https://www.linkedin.com/in/gabrielsebastianbrindo  
-- 🌐 https://www.gabrielbrindo.com.ar  
+- 🌐 https://portfolio-git-main-brindogabriels-projects.vercel.app  
 
 ---
 
