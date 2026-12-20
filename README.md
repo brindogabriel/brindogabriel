@@ -101,7 +101,7 @@ Utilizo IA como herramienta estratégica para:
 
 - 📧 **gabrielbrindo18@gmail.com**  
 - 💼 https://www.linkedin.com/in/gabrielsebastianbrindo  
-- 🌐 https://portfolio-git-main-brindogabriels-projects.vercel.app  
+- 🌐 [https://portfolio-gabriel-brindo.vercel.app](https://portfolio-gabriel-brindo.vercel.app) 
 
 ---
 
