@@ -114,6 +114,9 @@
     "overrides": {
       "FomentAR": {
         "icon": "brand:php"
+      },
+      "Cotiz-AR": {
+        "text": "Aplicación web para consultar las cotizaciones del dólar en un solo lugar (oficial, blue, MEP y CCL)."
       }
     },
     "empty": "No description yet.",
