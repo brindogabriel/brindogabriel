@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "login": "brindogabriel",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "projects",
+    "stack",
+    "wave",
+    "buttons",
+    "about",
+    "stats",
+    "streak"
+  ],
+  "hidden": [
+    "about",
+    "stats",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Gabriel Brindo",
+    "subtitle": "Desarrollador Web",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Buenos Aires, Argentina"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Laravel"
+      }
+    ]
+  },
+  "about": {
+    "title": "Acerca de mi",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Desarrollador Web FullStack"
+      },
+      {
+        "icon": "code",
+        "label": "Principalmente frontend"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Nextjs"
+          },
+          {
+            "icon": "brand:laravel",
+            "label": "Laravel"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "TailwindCSS"
+          },
+          {
+            "icon": "brand:bootstrap",
+            "label": "BootstrapCSS"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "PsicoAgenda",
+      "LaravelBreezeApi-NextJS",
+      "Cotiz-AR",
+      "FomentAR"
+    ],
+    "overrides": {
+      "FomentAR": {
+        "icon": "brand:php"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Actividad de GitHub",
+    "stars": "Estrellas conseguidas",
+    "contributions": "Contribuciones este año",
+    "repos": "Repos Publicos",
+    "followers": "Seguidores",
+    "calendar": "ULTIMOS 21 DIAS",
+    "weekdays": "DLMMJVS",
+    "languages": "Lenguajes entre los repositorios",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Racha",
+    "current": "Racha actual",
+    "longest": "El más largo de este año",
+    "days": "dia"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/brindogabriel"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Mi Pagina",
+        "url": "https://portfolio-gabriel-brindo.vercel.app",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "Todos los repositorios",
+        "url": "https://github.com/brindogabriel?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}

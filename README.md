@@ -1,108 +1,19 @@
-# 👋 Gabriel Sebastian Brindo  
-## 🚀 Full Stack Developer
+<div align="center">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,laravel,php,mysql,git" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hola, soy Gabriel Brindo"></picture>
 
-Desarrollador Full Stack.  
-Construyo aplicaciones modernas con React / Next.js y backend en Laravel bajo arquitectura API REST.  
-Enfocado en código limpio, escalabilidad y experiencia de usuario.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="41.992%" alt=""></picture><a href="https://github.com/brindogabriel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="16.014%" alt="github"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="41.992%" alt=""></picture>
 
-🎯 **Buscando mi primera oportunidad como Full Stack Developer Junior.**
+<a href="https://github.com/brindogabriel/PsicoAgenda"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-psicoagenda-dark.svg"><img src="assets/project-psicoagenda-light.svg" width="49%" alt="PsicoAgenda"></picture></a>&nbsp;<a href="https://github.com/brindogabriel/LaravelBreezeApi-NextJS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-laravelbreezeapi-nextjs-dark.svg"><img src="assets/project-laravelbreezeapi-nextjs-light.svg" width="49%" alt="LaravelBreezeApi-NextJS"></picture></a>
 
----
+<a href="https://github.com/brindogabriel/Cotiz-AR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cotiz-ar-dark.svg"><img src="assets/project-cotiz-ar-light.svg" width="49%" alt="Cotiz-AR"></picture></a>&nbsp;<a href="https://github.com/brindogabriel/FomentAR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-fomentar-dark.svg"><img src="assets/project-fomentar-light.svg" width="49%" alt="FomentAR"></picture></a>
 
-## 🧠 Stack Principal
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-### ⚙️ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql" />
-</p>
+<a href="https://portfolio-gabriel-brindo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Mi Pagina"></picture></a>&nbsp;&nbsp;<a href="https://github.com/brindogabriel?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="Todos los repositorios"></picture></a>
 
-### 🛠️ Herramientas
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+<a href="https://metawka.github.io/expressive-profile/?from=brindogabriel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
----
-
-## 🔥 Actualmente trabajando en
-
-- Arquitectura API REST (Laravel + Next.js)  
-- Autenticación basada en cookies + protección CSRF  
-- Integración OAuth (Google)  
-- Optimización de performance y buenas prácticas  
-
----
-
-## 🌟 Proyectos Destacados
-
-### 🧠 PsicoAgenda (En desarrollo)
-Sistema de gestión de turnos para profesionales de la salud mental.  
-Incluye autenticación, gestión de pacientes, calendario y sincronización con Google Calendar mediante OAuth.
-
-🔗 https://github.com/brindogabriel/PsicoAgenda
-
----
-
-### ⚙️ Laravel + Next.js Starter Template
-Plantilla base con Laravel Breeze (API) + Next.js.  
-Incluye autenticación con cookies, protección CSRF y estructura preparada para entornos productivos.
-
-🔗 https://github.com/brindogabriel/LaravelBreezeApi-NextJS  
-
----
-
-### 🛒 E-commerce – CopyPast  
-Plataforma de comercio electrónico con gestión de productos, carrito y experiencia de compra optimizada.
-
----
-
-### 🔧 Sistema de Gestión – FomentAR  
-Sistema administrativo para sociedad de fomento.  
-Incluye CRUD de socios, categorías, actividades y eventos.
-
-🔗 https://github.com/brindogabriel/FomentAR  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=brindogabriel&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=brindogabriel&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=brindogabriel&theme=tokyonight" />
-</p>
-
----
-
-## 🤖 Trabajo con IA
-
-Utilizo IA como herramienta estratégica para:
-
-- Análisis de requerimientos  
-- Refactorización y mejora de código  
-- Debugging  
-- Optimización de procesos  
-- Aprendizaje continuo  
-
----
-
-## 📬 Contacto
-
-- 📧 **gabrielbrindo18@gmail.com**  
-- 💼 https://www.linkedin.com/in/gabrielsebastianbrindo  
-- 🌐 [https://portfolio-gabriel-brindo.vercel.app](https://portfolio-gabriel-brindo.vercel.app) 
-
----
-
-☕ Café | ⚽ Boca | 💻 Código limpio
+</div>
