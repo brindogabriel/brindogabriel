@@ -1,7 +1,7 @@
 {
- "key": "9ed69caf",
+ "key": "9e6951b0",
  "stars": 5,
- "contributions": 101,
+ "contributions": 102,
  "repos": 9,
  "followers": 2,
  "languages": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 21,
     "today": true
    },
@@ -244,7 +244,7 @@
   {
    "name": "Cotiz-AR",
    "url": "https://github.com/brindogabriel/Cotiz-AR",
-   "text": "",
+   "text": "Aplicación web para consultar las cotizaciones del dólar en un solo lugar (oficial, blue, MEP y CCL).",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
