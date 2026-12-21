@@ -1,0 +1,305 @@
+{
+ "key": "9ed69caf",
+ "stars": 5,
+ "contributions": 101,
+ "repos": 9,
+ "followers": 2,
+ "languages": [
+  [
+   "JavaScript",
+   7449228
+  ],
+  [
+   "TypeScript",
+   554086
+  ],
+  [
+   "PHP",
+   308273
+  ],
+  [
+   "CSS",
+   168009
+  ],
+  [
+   "HTML",
+   11402
+  ],
+  [
+   "Hack",
+   11298
+  ],
+  [
+   "SCSS",
+   8233
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 12,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "LaravelBreezeApi-NextJS",
+   "url": "https://github.com/brindogabriel/LaravelBreezeApi-NextJS",
+   "text": "Starter template fullstack que integra Laravel Breeze en modo API con Next.js, diseñado para acelerar el desarrollo de aplicaciones modernas mediante una arquitectura limpia, autenticación preparada y configuración base lista para escalar.",
+   "fork": false,
+   "stars": 4,
+   "language": "PHP",
+   "topics": [
+    "fullstack",
+    "laravel",
+    "nextjs",
+    "tailwindcss",
+    "starter-template",
+    "backend",
+    "frontend"
+   ]
+  },
+  {
+   "name": "PsicoAgenda",
+   "url": "https://github.com/brindogabriel/PsicoAgenda",
+   "text": "Sistema de gestión para psicólogos con control de pacientes, turnos y calendario — Laravel API + Next.js frontend",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "agenda",
+    "dashboard",
+    "fullcalendar",
+    "laravel",
+    "nextjs",
+    "psicologia",
+    "shadcn",
+    "tailwindcss"
+   ]
+  },
+  {
+   "name": "WhaChatGenLink",
+   "url": "https://github.com/brindogabriel/WhaChatGenLink",
+   "text": "Generador de links para abrir chats de WhatsApp sin agendar el numero",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "FomentAR",
+   "url": "https://github.com/brindogabriel/FomentAR",
+   "text": "Sistema de gestión administrativa para sociedades de fomento",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "bootstrap",
+    "mysql",
+    "php",
+    "system-administration"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "LaravelBreezeApi-NextJS",
+   "url": "https://github.com/brindogabriel/LaravelBreezeApi-NextJS",
+   "text": "Starter template fullstack que integra Laravel Breeze en modo API con Next.js, diseñado para acelerar el desarrollo de aplicaciones modernas mediante una arquitectura limpia, autenticación preparada y configuración base lista para escalar.",
+   "fork": false,
+   "stars": 4,
+   "language": "PHP",
+   "topics": [
+    "fullstack",
+    "laravel",
+    "nextjs",
+    "tailwindcss",
+    "starter-template",
+    "backend",
+    "frontend"
+   ]
+  },
+  {
+   "name": "FomentAR",
+   "url": "https://github.com/brindogabriel/FomentAR",
+   "text": "Sistema de gestión administrativa para sociedades de fomento",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "bootstrap",
+    "mysql",
+    "php",
+    "system-administration"
+   ]
+  },
+  {
+   "name": "PsicoAgenda",
+   "url": "https://github.com/brindogabriel/PsicoAgenda",
+   "text": "Sistema de gestión para psicólogos con control de pacientes, turnos y calendario — Laravel API + Next.js frontend",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "agenda",
+    "dashboard",
+    "fullcalendar",
+    "laravel",
+    "nextjs",
+    "psicologia",
+    "shadcn",
+    "tailwindcss"
+   ]
+  },
+  {
+   "name": "Cotiz-AR",
+   "url": "https://github.com/brindogabriel/Cotiz-AR",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "estructura-talent-pool",
+   "url": "https://github.com/brindogabriel/estructura-talent-pool",
+   "text": "Repositorio de CVs en formato texto plano en un archivo TXT.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "WhaChatGenLink",
+   "url": "https://github.com/brindogabriel/WhaChatGenLink",
+   "text": "Generador de links para abrir chats de WhatsApp sin agendar el numero",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "first-contributions",
+   "url": "https://github.com/brindogabriel/first-contributions",
+   "text": "🚀✨ Help beginners to contribute to open source projects",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Portfolio",
+   "url": "https://github.com/brindogabriel/Portfolio",
+   "text": "Mi portfolio",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "portfolio",
+    "tailwindcss",
+    "typescript"
+   ]
+  },
+  {
+   "name": "brindogabriel",
+   "url": "https://github.com/brindogabriel/brindogabriel",
+   "text": "Mi readme",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "markdown"
+   ]
+  }
+ ]
+}
